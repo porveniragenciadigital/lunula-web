@@ -46,12 +46,23 @@ img{max-width:100%}
 .lu-phones figure:not(.lu-pc)>div{box-shadow:0 20px 32px -20px rgba(58,20,48,.5)!important}
 .lu-phones figure.lu-pc>div{width:100%!important}
 .lu-phones figure.lu-pc>div[aria-hidden]{height:auto!important}
-.lu-nl{display:none}
+.lu-nl{display:none!important}
+header nav a[href="#lista"]{display:none!important}
 #empezar figure>div{width:min(240px,64vw)!important;max-width:none!important}
-body{padding-bottom:84px}
+#lu-burger{display:inline-flex!important}
+#cuentas [style*="margin-top:28px;display:flex;flex-direction:column"]>div{align-items:center!important;justify-content:center!important;text-align:center}
+#cuentas [role=group]{justify-content:center!important}
+#cuentas h2,#cuentas p{text-align:center}
+#cuentas p{margin-left:auto!important;margin-right:auto!important}
 }
 #lu-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 34px -8px rgba(58,20,48,.6),0 0 0 1px rgba(58,20,48,.12);transform:translateY(140%);transition:transform .25s ease}
 @media (max-width:720px){#lu-sticky{display:flex}}
+#lu-burger{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1.5px solid rgba(246,227,207,.4);border-radius:50%;background:transparent;color:#F6E3CF;cursor:pointer}
+#lu-menu{border-top:1px solid rgba(246,227,207,.16)}
+#lu-menu[hidden]{display:none}
+#lu-menu a{display:flex;align-items:center;min-height:56px;padding:0 32px;color:#F3DDE4;font-size:18px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(246,227,207,.12)}
+#lu-menu a.p{margin:16px 32px 24px;justify-content:center;border:0;border-radius:999px;background:#F6E3CF;color:#3A1430;padding:0}
+@media (min-width:721px){#lu-menu{display:none!important}}
 #lu-sticky.on{transform:none}
 @media (prefers-reduced-motion:reduce){#lu-sticky{transition:none}}
 #lista p,#lista label,#cuentas p{overflow-wrap:anywhere}
@@ -60,6 +71,13 @@ header a:first-child,.lu-nl,footer a{display:inline-flex;align-items:center;min-
 summary{list-style:none}summary::-webkit-details-marker{display:none}
 summary::after{content:"+";margin-left:auto;padding-left:16px;font-weight:400;font-size:24px;color:#7A3468}
 details[open] summary::after{content:"−"}
+a{text-decoration:none;overflow-wrap:anywhere}
+p a:not(.cta),li a:not(.cta),dd a:not(.cta),#preguntas a{font-weight:700;color:#7A3468;background:rgba(122,52,104,.1);border-radius:6px;padding:0px 8px;margin:0 -2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background .15s}
+p a:not(.cta):hover,li a:not(.cta):hover,dd a:not(.cta):hover,#preguntas a:hover{background:rgba(122,52,104,.2)}
+main h2{line-height:1.2}
+dd{overflow-wrap:anywhere}
+@media (max-width:560px){main dl{grid-template-columns:minmax(0,1fr)!important;gap:4px!important}main dd{margin-bottom:12px!important}}
+.lu-back{padding:0 20px;border:1.5px solid rgba(246,227,207,.4);border-radius:999px}
 
 body{margin:0;background:#FCF7F9}
 :focus-visible{outline:3px solid #B98557;outline-offset:3px}
@@ -74,7 +92,7 @@ body{margin:0;background:#FCF7F9}
         <svg width="32" height="32" viewBox="0 0 80 80" aria-hidden="true"><defs><clipPath id="pv"><circle cx="40" cy="40" r="37"/></clipPath></defs><circle cx="40" cy="40" r="37" fill="#F6E3CF"/><circle cx="40" cy="78" r="24" fill="#7A3468" clip-path="url(#pv)"/></svg>
         <span style="font-family:Fraunces,serif;font-weight:500;font-size:28px;line-height:1">Lúnula</span>
       </a>
-      <a href="./" style="display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;color:#F3DDE4">Volver a la página</a>
+      <a href="./" class="lu-back" style="display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;color:#F3DDE4">Volver a la página</a>
     </div>
   </header>
   <main style="max-width:880px;margin:0 auto;box-sizing:border-box;padding:72px 32px 96px;font-size:17px;line-height:1.7;color:#4B3446">
@@ -125,7 +143,7 @@ body{margin:0;background:#FCF7F9}
     <div style="margin-top:56px;padding:24px 28px;border-radius:24px;background:#F6E3CF;color:#5A3A1C;font-size:15px;line-height:1.6">Esta política es solo para la lista de espera. Cuando Lúnula funcione en tu salón y trate datos de tus clientas, firmaremos un contrato de encargo de tratamiento aparte.</div>
   </main>
   <footer style="background:#3A1430;color:#F3DDE4">
-    <div style="max-width:880px;margin:0 auto;box-sizing:border-box;padding:32px;font-size:14px">Lúnula es un producto de <a href="https://www.porveniragenciadigital.com/" target="_blank" rel="noopener" style="color:inherit;font-weight:600">Porvenir Agencia Digital</a></div>
+    <div style="max-width:880px;margin:0 auto;box-sizing:border-box;padding:32px;font-size:14px">Lúnula es un producto de <a href="https://www.porveniragenciadigital.com/" target="_blank" rel="noopener" style="color:inherit;font-weight:600">Porvenir Agencia Digital</a><nav aria-label="Legal" style="display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:8px"><a href="aviso-legal.html" style="color:#F3DDE4">Aviso legal</a><a href="privacidad.html" style="color:#F3DDE4">Privacidad</a><a href="politica-cookies.html" style="color:#F3DDE4">Cookies</a></nav></div>
   </footer>
 </div>
 </body>

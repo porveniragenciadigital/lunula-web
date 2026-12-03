@@ -46,12 +46,23 @@ img{max-width:100%}
 .lu-phones figure:not(.lu-pc)>div{box-shadow:0 20px 32px -20px rgba(58,20,48,.5)!important}
 .lu-phones figure.lu-pc>div{width:100%!important}
 .lu-phones figure.lu-pc>div[aria-hidden]{height:auto!important}
-.lu-nl{display:none}
+.lu-nl{display:none!important}
+header nav a[href="#lista"]{display:none!important}
 #empezar figure>div{width:min(240px,64vw)!important;max-width:none!important}
-body{padding-bottom:84px}
+#lu-burger{display:inline-flex!important}
+#cuentas [style*="margin-top:28px;display:flex;flex-direction:column"]>div{align-items:center!important;justify-content:center!important;text-align:center}
+#cuentas [role=group]{justify-content:center!important}
+#cuentas h2,#cuentas p{text-align:center}
+#cuentas p{margin-left:auto!important;margin-right:auto!important}
 }
 #lu-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 34px -8px rgba(58,20,48,.6),0 0 0 1px rgba(58,20,48,.12);transform:translateY(140%);transition:transform .25s ease}
 @media (max-width:720px){#lu-sticky{display:flex}}
+#lu-burger{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1.5px solid rgba(246,227,207,.4);border-radius:50%;background:transparent;color:#F6E3CF;cursor:pointer}
+#lu-menu{border-top:1px solid rgba(246,227,207,.16)}
+#lu-menu[hidden]{display:none}
+#lu-menu a{display:flex;align-items:center;min-height:56px;padding:0 32px;color:#F3DDE4;font-size:18px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(246,227,207,.12)}
+#lu-menu a.p{margin:16px 32px 24px;justify-content:center;border:0;border-radius:999px;background:#F6E3CF;color:#3A1430;padding:0}
+@media (min-width:721px){#lu-menu{display:none!important}}
 #lu-sticky.on{transform:none}
 @media (prefers-reduced-motion:reduce){#lu-sticky{transition:none}}
 #lista p,#lista label,#cuentas p{overflow-wrap:anywhere}
@@ -60,6 +71,13 @@ header a:first-child,.lu-nl,footer a{display:inline-flex;align-items:center;min-
 summary{list-style:none}summary::-webkit-details-marker{display:none}
 summary::after{content:"+";margin-left:auto;padding-left:16px;font-weight:400;font-size:24px;color:#7A3468}
 details[open] summary::after{content:"−"}
+a{text-decoration:none;overflow-wrap:anywhere}
+p a:not(.cta),li a:not(.cta),dd a:not(.cta),#preguntas a{font-weight:700;color:#7A3468;background:rgba(122,52,104,.1);border-radius:6px;padding:0px 8px;margin:0 -2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background .15s}
+p a:not(.cta):hover,li a:not(.cta):hover,dd a:not(.cta):hover,#preguntas a:hover{background:rgba(122,52,104,.2)}
+main h2{line-height:1.2}
+dd{overflow-wrap:anywhere}
+@media (max-width:560px){main dl{grid-template-columns:minmax(0,1fr)!important;gap:4px!important}main dd{margin-bottom:12px!important}}
+.lu-back{padding:0 20px;border:1.5px solid rgba(246,227,207,.4);border-radius:999px}
 
 body{margin:0;background:#FCF7F9}
 a{color:inherit}
@@ -97,8 +115,9 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-left:16px!
         <a class="lu-nl" href="#cuentas" style="text-decoration:none;color:#F3DDE4">Haz cuentas</a>
         <a class="lu-nl" href="#precio" style="text-decoration:none;color:#F3DDE4">Precio</a>
         <a href="#lista" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#F6E3CF;color:#3A1430;text-decoration:none">Apúntate</a>
-      </nav>
+      <button id="lu-burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="lu-menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="o" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18" style="display:none"/></svg></button></nav>
     </div>
+    <div id="lu-menu" hidden><a href="#que-hace">Cómo funciona</a><a href="#cuentas">Haz cuentas</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a><a class="p" href="#lista">Apuntarme a la lista</a></div>
   </header>
 
   <section id="inicio" style="position:relative;overflow:hidden;background:radial-gradient(1000px 620px at 82% 10%,#7A3468 0%,#3A1430 62%);color:#F6E3CF">
@@ -112,7 +131,7 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-left:16px!
         <ul class="lu-h" style="margin:24px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.45;color:#FCF7F9;animation-delay:.55s"><li style="display:flex;gap:12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9C9A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M5 12l5 5 9-10"/></svg><span>Contesta al momento, también de noche</span></li><li style="display:flex;gap:12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9C9A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M5 12l5 5 9-10"/></svg><span>Recuerda las citas y avisa del retoque</span></li><li style="display:flex;gap:12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9C9A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><path d="M5 12l5 5 9-10"/></svg><span>Ofrece los huecos libres a quien le encajan</span></li></ul>
         <div class="lu-h" style="margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;animation-delay:.65s">
           <a href="#lista" style="display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:999px;background:#F6E3CF;color:#3A1430;font-size:17px;font-weight:700;text-decoration:none;box-shadow:0 18px 40px -16px rgba(0,0,0,.55)">Quiero estar en el piloto</a>
-          <a href="#que-hace" style="display:inline-flex;align-items:center;min-height:48px;font-size:16px;font-weight:600;color:#F6E3CF;text-decoration:underline;text-underline-offset:4px">Ver cómo funciona</a>
+          <a href="#que-hace" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1.5px solid rgba(246,227,207,.4);border-radius:999px;font-size:16px;font-weight:600;color:#F6E3CF;text-decoration:none">Ver cómo funciona</a>
         </div>
         <p class="lu-h" style="margin:20px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;font-size:15px;line-height:1.5;color:#F3DDE4;animation-delay:.8s"><span style="display:inline-flex;padding:8px 16px;border-radius:999px;background:#F6E3CF;color:#6A4318;font-weight:700">3 meses gratis para los 5 primeros salones</span><span>En marcha en unos 15 minutos</span></p>
       </div>
@@ -321,7 +340,7 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-left:16px!
   <footer style="background:#3A1430;color:#F3DDE4">
     <div style="max-width:1200px;margin:0 auto;box-sizing:border-box;padding:40px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:14px">
       <span>Lúnula es un producto de <a href="https://www.porveniragenciadigital.com/" target="_blank" rel="noopener" style="color:#F6E3CF;font-weight:600;text-underline-offset:3px">Porvenir Agencia Digital</a></span>
-      <nav aria-label="Legal" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px"><a href="https://www.instagram.com/lunula.agenda/" target="_blank" rel="noopener" aria-label="Instagram de Lúnula: @lunula.agenda" title="@lunula.agenda en Instagram" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-12px 0 -12px -12px;color:#F3DDE4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.porveniragenciadigital.com/pages/aviso-legal.html" target="_blank" rel="noopener" style="color:#F3DDE4">Aviso legal</a><a href="privacidad.html" style="color:#F3DDE4">Privacidad</a><a href="https://www.porveniragenciadigital.com/pages/politica-cookies.html" target="_blank" rel="noopener" style="color:#F3DDE4">Cookies</a></nav>
+      <nav aria-label="Legal" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px"><a href="https://www.instagram.com/lunula.agenda/" target="_blank" rel="noopener" aria-label="Instagram de Lúnula: @lunula.agenda" title="@lunula.agenda en Instagram" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-12px 0 -12px -12px;color:#F3DDE4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a href="aviso-legal.html" style="color:#F3DDE4">Aviso legal</a><a href="privacidad.html" style="color:#F3DDE4">Privacidad</a><a href="politica-cookies.html" style="color:#F3DDE4">Cookies</a></nav>
     </div>
   </footer>
 </div>
@@ -352,12 +371,16 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-left:16px!
     render();
   });
   render();
-  var st2=document.getElementById('lu-sticky'), hero=document.getElementById('inicio'), lista=document.getElementById('lista'), vis={h:true,l:false};
-  function upd(){var on=!vis.h&&!vis.l; st2.classList.toggle('on',on); st2.setAttribute('aria-hidden',on?'false':'true'); st2.tabIndex=on?0:-1;}
+  var st2=document.getElementById('lu-sticky'), hero=document.getElementById('inicio'), lista=document.getElementById('lista'), vis={h:true,l:false,f:false}, foot=document.querySelector('footer');
+  function upd(){var on=!vis.h&&!vis.l&&!vis.f; st2.classList.toggle('on',on); st2.setAttribute('aria-hidden',on?'false':'true'); st2.tabIndex=on?0:-1;}
   if(st2&&'IntersectionObserver' in window){
     new IntersectionObserver(function(e){vis.h=e[0].isIntersecting;upd();},{threshold:0}).observe(hero);
     new IntersectionObserver(function(e){vis.l=e[0].isIntersecting;upd();},{threshold:0}).observe(lista);
+    if(foot) new IntersectionObserver(function(e){vis.f=e[0].isIntersecting;upd();},{threshold:0}).observe(foot);
   }
+  var bg=document.getElementById('lu-burger'), mn=document.getElementById('lu-menu');
+  function tog(o){mn.hidden=!o; bg.setAttribute('aria-expanded',o?'true':'false'); bg.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú'); bg.querySelector('.o').style.display=o?'none':''; bg.querySelector('.x').style.display=o?'':'none';}
+  if(bg&&mn){ bg.addEventListener('click',function(){tog(mn.hidden);}); mn.addEventListener('click',function(e){if(e.target.closest('a'))tog(false);}); document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mn.hidden){tog(false);bg.focus();}}); }
   var f=document.getElementById('lista-form'); if(!f) return;
   var err=document.getElementById('lista-error');
   function fail(m){err.textContent=m; err.hidden=false;}
