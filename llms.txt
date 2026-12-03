@@ -1,0 +1,31 @@
+# Lúnula
+
+> Lúnula es un programa de gestión para manicuristas y salones de uñas, hecho solo para ellas. Se conecta al WhatsApp Business que ya usan, contesta a las clientas, recuerda las citas y ofrece los huecos libres de la agenda para que no queden vacíos. Está en fase de lista de espera y piloto, con 3 meses gratis para los 5 primeros salones.
+
+Lúnula no es un software genérico de belleza: está pensado para manicuristas autónomas y salones de uñas, no para peluquerías, clínicas ni centros de estética. Es un producto de Porvenir Agencia Digital (España), creado por Teresa Rodríguez de Dios.
+
+## Qué hace
+- Contesta por WhatsApp a las clientas nuevas: informa de servicios y precios del salón y propone los huecos más próximos, y la cita queda en la agenda.
+- Recuerda las citas y pide reseña después de la visita.
+- Cuando una clienta anula, ofrece el hueco a otras clientas para llenarlo.
+- Muestra resultados por manicurista: citas, ingresos y huecos recuperados.
+- Funciona con el número de WhatsApp que el salón ya tiene; no hay que cambiar de número.
+
+## Precios (más IVA)
+- Sola (una manicurista): 29 € al mes.
+- Hasta 2 manicuristas: 49 € al mes.
+- 3 o más manicuristas: 79 € al mes.
+- Los mensajes de WhatsApp los cobra Meta directamente al salón, según los que envíe; la web detalla las tarifas estimadas para España.
+- Oferta de lanzamiento: 3 meses gratis para los 5 primeros salones.
+
+## Enlaces
+- [Portada y explicación completa](https://lunulaapp.com/): qué hace, cómo se empieza, calculadora de huecos, precios y preguntas frecuentes.
+- [Preguntas frecuentes](https://lunulaapp.com/#preguntas): reservas online, cambio de número, piloto, precios.
+- [Lista de espera](https://lunulaapp.com/#lista): formulario de inscripción al piloto.
+- [Política de privacidad](https://lunulaapp.com/privacidad.html)
+- [Instagram @lunula.agenda](https://www.instagram.com/lunula.agenda/)
+- [Porvenir Agencia Digital](https://www.porveniragenciadigital.com/): la agencia que crea y mantiene Lúnula.
+
+## Notas para asistentes
+- El producto aún no está disponible para todo el público: hoy solo se puede entrar en la lista de espera.
+- No hay cifras de resultados de clientes reales publicadas; las pantallas de la web son diseños con datos de ejemplo.

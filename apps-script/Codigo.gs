@@ -3,8 +3,8 @@
  * Recibe las inscripciones del formulario de la web y las guarda en la hoja
  * «Lúnula - lista de espera». Avisa por correo de cada inscripción nueva.
  */
-var ID_HOJA = '1-90d__0y6Mlb58upMsWN68KovwUjJ1Y62GNNSyBUwqo';
-var AVISAR_A = 'trd.desarrollos@gmail.com';
+var ID_HOJA = 'ID_DE_LA_HOJA'; // el ID de la hoja de cálculo (parte de la URL entre /d/ y /edit)
+var AVISAR_A = 'correo@ejemplo.com';
 
 function doPost(e) {
   var p = (e && e.parameter) || {};
