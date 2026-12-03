@@ -401,6 +401,7 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-left:16px!
     var btn=f.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Enviando…';
     var d=new URLSearchParams(); ['nombre','salon','contacto','equipo','citas'].forEach(function(k){d.append(k,f[k].value.trim());}); d.append('consentimiento','sí');
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:d}).then(function(){
+      try{ if(window.gtag) gtag('event','generate_lead',{equipo:f.equipo.value,citas:f.citas.value,pagina:location.pathname}); }catch(_){}
       f.hidden=true; var ok=document.getElementById('lista-ok'); ok.hidden=false; ok.focus();
     }).catch(function(){btn.disabled=false; btn.textContent='Apuntarme a la lista'; fail('No se ha podido enviar. Revisa tu conexión e inténtalo otra vez.');});
   });
