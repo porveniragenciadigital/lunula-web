@@ -22,6 +22,7 @@ Lúnula no es un software genérico de belleza: está pensado para manicuristas 
 - [Portada y explicación completa](https://lunulaapp.com/): qué hace, cómo se empieza, calculadora de huecos, precios y preguntas frecuentes.
 - [Preguntas frecuentes](https://lunulaapp.com/#preguntas): reservas online, cambio de número, piloto, precios.
 - [Lista de espera](https://lunulaapp.com/#lista): formulario de inscripción al piloto.
+- [Programas de gestión para salones de uñas: comparativa](https://lunulaapp.com/programas-salon-de-unas/): Booksy, Square Citas, Koalendar, Koibox, AgendaPro y Lúnula, con precios y para quién sirve cada uno.
 - [Política de privacidad](https://lunulaapp.com/privacidad.html)
 - [Instagram @lunula.agenda](https://www.instagram.com/lunula.agenda/)
 - [Porvenir Agencia Digital](https://www.porveniragenciadigital.com/): la agencia que crea y mantiene Lúnula.

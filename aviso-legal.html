@@ -58,10 +58,15 @@ header nav a[href="#lista"]{display:none!important}
 #lu-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 34px -8px rgba(58,20,48,.6),0 0 0 1px rgba(58,20,48,.12);transform:translateY(140%);transition:transform .25s ease}
 @media (max-width:720px){#lu-sticky{display:flex}}
 #lu-burger{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1.5px solid rgba(246,227,207,.4);border-radius:50%;background:transparent;color:#F6E3CF;cursor:pointer}
-#lu-menu{border-top:1px solid rgba(246,227,207,.16)}
+#lu-menu{position:fixed;top:92px;left:0;right:0;bottom:0;z-index:60;overflow-y:auto;background:#3A1430;display:flex;flex-direction:column;padding:8px 32px 32px}
 #lu-menu[hidden]{display:none}
-#lu-menu a{display:flex;align-items:center;min-height:56px;padding:0 32px;color:#F3DDE4;font-size:18px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(246,227,207,.12)}
-#lu-menu a.p{margin:16px 32px 24px;justify-content:center;border:0;border-radius:999px;background:#F6E3CF;color:#3A1430;padding:0}
+#lu-menu a{display:flex;align-items:center;justify-content:space-between;min-height:68px;color:#F6E3CF;font-family:Fraunces,serif;font-size:28px;font-weight:400;text-decoration:none;border-bottom:1px solid rgba(246,227,207,.14)}
+#lu-menu a::after{content:"";width:8px;height:8px;border-top:2px solid rgba(246,227,207,.5);border-right:2px solid rgba(246,227,207,.5);transform:rotate(45deg);margin-right:4px}
+#lu-menu a.p{margin-top:auto;justify-content:center;min-height:56px;border:0;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 17px "Plus Jakarta Sans",system-ui,sans-serif}
+#lu-menu a.p::after{display:none}
+#lu-menu .m-s{margin:24px 0 20px;font-size:14px;color:#BFA3B4}
+body.lu-lock{overflow:hidden}
+@media (max-width:720px){header{position:sticky;top:0;z-index:70}}
 @media (min-width:721px){#lu-menu{display:none!important}}
 #lu-sticky.on{transform:none}
 @media (prefers-reduced-motion:reduce){#lu-sticky{transition:none}}
