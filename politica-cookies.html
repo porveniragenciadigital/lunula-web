@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Política de cookies · Lúnula</title>
 <meta name="description" content="Qué cookies usa lunulaapp.com (Google Analytics) y cómo desactivarlas.">
 <link rel="canonical" href="https://lunulaapp.com/politica-cookies.html">
@@ -57,8 +57,14 @@ header nav a[href="#lista"]{display:none!important}
 #cuentas h2,#cuentas p{text-align:center}
 #cuentas p{margin-left:auto!important;margin-right:auto!important}
 }
-#lu-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 34px -8px rgba(58,20,48,.6),0 0 0 1px rgba(58,20,48,.12);transform:translateY(140%);transition:transform .25s ease}
+#lu-sticky{position:fixed;left:calc(16px + env(safe-area-inset-left));right:calc(16px + env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));z-index:50;display:none;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 34px -8px rgba(58,20,48,.6),0 0 0 1px rgba(58,20,48,.12);transform:translateY(140%);transition:transform .25s ease}
 @media (max-width:720px){#lu-sticky{display:flex}}
+@media (max-width:720px){#lu-sticky{padding:12px 20px;text-align:center;line-height:1.25;box-sizing:border-box}
+footer>div{flex-direction:column!important;justify-content:center!important;align-items:center!important;text-align:center!important;gap:20px!important}
+footer>div>span a{display:inline!important;min-height:0!important;white-space:nowrap}
+footer nav{justify-content:center!important;align-items:center!important;gap:4px 24px!important}
+footer nav a:first-child{flex:0 0 100%!important;margin:0!important;justify-content:center!important}
+.lu-calc-h{text-align:left!important}}
 #lu-burger{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1.5px solid rgba(246,227,207,.4);border-radius:50%;background:transparent;color:#F6E3CF;cursor:pointer}
 #lu-menu{position:fixed;top:92px;left:0;right:0;bottom:0;z-index:60;overflow-y:auto;background:#3A1430;display:flex;flex-direction:column;padding:8px 32px 32px}
 #lu-menu[hidden]{display:none}
