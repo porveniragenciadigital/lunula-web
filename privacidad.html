@@ -29,6 +29,19 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 *,*::before,*::after{box-sizing:border-box}
 img{max-width:100%}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+@media (max-width:720px){
+.lu-phones{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -32px!important;padding:6px 32px 18px;gap:14px!important;scrollbar-width:none;flex:0 0 auto!important;width:calc(100% + 64px)}
+.lu-phones::-webkit-scrollbar{display:none}
+.lu-phones>figure{scroll-snap-align:center;flex:0 0 auto!important}
+.lu-phones figure>div{width:min(236px,64vw)!important;max-width:none!important}
+.lu-nl{display:none}
+#empezar figure>div{width:min(240px,64vw)!important;max-width:none!important}
+body{padding-bottom:84px}
+}
+#lu-sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:#F6E3CF;color:#3A1430;font:700 16px "Plus Jakarta Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 14px 34px -8px rgba(58,20,48,.6),0 0 0 1px rgba(58,20,48,.12);transform:translateY(140%);transition:transform .25s ease}
+@media (max-width:720px){#lu-sticky{display:flex}}
+#lu-sticky.on{transform:none}
+@media (prefers-reduced-motion:reduce){#lu-sticky{transition:none}}
 summary{list-style:none}summary::-webkit-details-marker{display:none}
 summary::after{content:"+";margin-left:auto;padding-left:16px;font-weight:400;font-size:24px;color:#7A3468}
 details[open] summary::after{content:"−"}
