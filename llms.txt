@@ -6,10 +6,10 @@ Lúnula no es un software genérico de belleza: está pensado para manicuristas 
 
 ## Qué hace
 - Contesta por WhatsApp a las clientas nuevas: informa de servicios y precios del salón y propone los huecos más próximos, y la cita queda en la agenda.
-- Recuerda las citas y pide reseña después de la visita.
+- Recuerda las citas y avisa del retoque a las clientas.
 - Cuando una clienta anula, ofrece el hueco a otras clientas para llenarlo.
-- Muestra resultados por manicurista: citas, ingresos y huecos recuperados.
-- Funciona con el número de WhatsApp que el salón ya tiene; no hay que cambiar de número.
+- Los recordatorios y avisos que envía por su cuenta solo salen a clientas que han dado su permiso: Lúnula se lo pide la primera vez que hablan con el salón y pueden darse de baja escribiendo BAJA.
+- La idea es trabajar dentro del WhatsApp Business que el salón ya tiene; se está comprobando en el piloto con cada salón.
 
 ## Precios (más IVA)
 - Sola (una manicurista): 29 € al mes.
